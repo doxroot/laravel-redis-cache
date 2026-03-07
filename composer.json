@@ -1,0 +1,23 @@
+{
+    "name": "doxroot/laravel-redis-cache",
+    "description": "A simple way to cache things in Laravel framework using \"tags\"",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^10.0|^11.00|^12.00",
+        "ext-redis": "*"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Doxroot\\LaravelRedisCache\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "DoxRoot",
+            "email": "xizprodev@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
