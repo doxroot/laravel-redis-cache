@@ -108,9 +108,10 @@ abstract class AbstractRedisCache extends Cache
         Redis::select(config('database.redis.cache.database'));
 
         $redisPrefix = config('database.redis.options.prefix');
+        $redisCachePrefix = config('cache.prefix');
         $match = $filterKey
-            ? $redisPrefix . static::$cachePrefix . ':' . $filterKey . ':*'
-            : $redisPrefix . static::$cachePrefix . ':*';
+            ? $redisPrefix . $redisCachePrefix . static::$cachePrefix . ':' . $filterKey . ':*'
+            : $redisPrefix . $redisCachePrefix .static::$cachePrefix . ':*';
         $it = null;
 
         /** @var \Redis $redisClient */
