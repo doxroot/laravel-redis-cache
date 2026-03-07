@@ -1,3 +1,7 @@
+## Installation
+
+composer require doxroot/laravel-redis-cache
+
 ## Purpose
 
 This library uses Laravel, but with a different approach to tags. It's mutch to say tags, as it uses the default Laravel cache system to create just a wrapper and nothing more around a powerful cache from the default Laravel core system.
